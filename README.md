@@ -47,7 +47,7 @@ Do paid apps perform better than free apps?
 
 ⚡ Installation & Usage
 # Clone the repository
-git clone https://github.com/your-username/google-playstore-eda.git
+git clone https://github.com/kumkum0023/Google_Playstore_Analysis/blob/main/EDA_google_playstore.ipynb
 
 # Open project
 cd google-playstore-eda
