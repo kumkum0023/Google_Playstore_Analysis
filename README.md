@@ -32,13 +32,21 @@ Do paid apps perform better than free apps?
  ┃ ┣ installs_analysis.png
  ┃ ┗ category_chart.png
 📊 Visual Insights
-⭐ Ratings Distribution
-<p align="center"> <img src="https://via.placeholder.com/800x350?text=Ratings+Distribution" /> </p>
-📥 Installs Analysis
-<p align="center"> <img src="https://via.placeholder.com/800x350?text=Installs+Analysis" /> </p>
-📱 Category Popularity
-<p align="center"> <img src="https://via.placeholder.com/800x350?text=Category+Popularity" /> </p>
-📈 Key Insights
+## ⭐ Ratings Distribution
+![Ratings](images/ratings_distribution.png)
+
+## 📥 Installs Analysis
+![Installs](images/installs_analysis.png)
+
+## 📱 Category Popularity
+![Category](images/category_popularity.png)
+
+## 📈 Key Insights
+- 🔹 Most apps have ratings between **4.0 - 4.5**
+- 🔹 Free apps dominate in terms of installs
+- 🔹 Categories like **Family, Game, and Tools** are most popular
+- 🔹 Higher installs often correlate with better ratings
+- 🔹 A few apps show extreme values (outliers) in installs and reviews
 
 🚀 Free apps dominate the ecosystem
 📊 Most apps have ratings between 4.0 – 4.5
